@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nandini Goswami | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Nandini Goswami, a computer science student interested in AI and machine learning. Shows projects, skills, internships, education and contact links in a single scrolling page.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0);--bg:#f3f5fb;--ink:#1b1f4b;--soft:#4d5278;--line:#c9cde4;--acc:#a3246e;--alt:#0f7c80}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#14163a;--ink:#eef0ff;--soft:#b6bbe0;--line:#363a6b;--acc:#ff85c2;--alt:#5fd6d6}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#14163a;--ink:#eef0ff;--soft:#b6bbe0;--line:#363a6b;--acc:#ff85c2;--alt:#5fd6d6}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0)}
+body{background:var(--bg);color:var(--ink);font:1.08rem/1.6 "Source Sans 3",system-ui,sans-serif}
+main,nav,footer{max-width:60rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+a{color:var(--acc);font-weight:600}
+a:focus-visible{outline:3px solid var(--alt);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding-block:1.25rem}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;padding-block:3rem}
+h1{font-size:clamp(3rem,10vw,5.5rem);font-weight:800}
+.hero p{color:var(--soft);max-width:34rem;margin:1rem 0 1.5rem;font-size:1.2rem}
+.hero a{margin-right:1.25rem}
+svg{width:100%;height:auto}
+section{border-top:1px solid var(--line);padding-block:2.5rem}
+h2{font-size:2rem;margin-bottom:1.25rem}
+article,.row{display:grid;grid-template-columns:15rem 1fr;gap:1.5rem;padding-block:1.1rem}
+h3{font-size:1.3rem}
+small{display:block;color:var(--alt);font-size:.95rem;font-weight:600;margin-top:.3rem}
+@media(max-width:640px){.hero,article,.row{grid-template-columns:1fr;gap:.6rem}.hero svg{max-width:18rem}}
+footer{padding-block:2rem 3rem;border-top:1px solid var(--line);color:var(--soft)}
+</style></head><body>
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<main>
+<div class="hero"><div>
+<h1>Nandini Goswami</h1>
+<p>Computer science student in Ahmedabad, building machine learning and data projects on the way to becoming an AI/ML engineer.</p>
+<a href="#projects">See my projects</a><a href="https://github.com/nandini-debug" target="_blank" rel="noopener">Visit my GitHub</a>
+</div>
+<svg viewBox="0 0 200 200" role="img" aria-label="Illustration of two groups of data points separated by a curve">
+<path d="M10 170C70 160 80 60 190 30" fill="none" stroke="var(--ink)" stroke-width="2"/>
+<g fill="var(--acc)"><circle cx="30" cy="40" r="6"/><circle cx="55" cy="75" r="6"/><circle cx="72" cy="30" r="6"/><circle cx="28" cy="110" r="6"/><circle cx="100" cy="48" r="6"/><circle cx="55" cy="130" r="6"/></g>
+<g fill="var(--alt)"><circle cx="110" cy="150" r="6"/><circle cx="145" cy="105" r="6"/><circle cx="168" cy="160" r="6"/><circle cx="175" cy="75" r="6"/><circle cx="128" cy="180" r="6"/><circle cx="90" cy="175" r="6"/></g></svg>
+</div>
+<section id="projects"><h2>Projects</h2>
+<article><div><h3>Customer Churn AI Platform</h3><small>Python, Random Forest, Streamlit, Plotly, SQLite, Pandas</small></div><div>An end-to-end app that predicts whether a customer is likely to leave. It covers data preprocessing, a Random Forest classifier and interactive dashboards for exploring churn patterns.<br><a href="https://github.com/nandini-debug/customer-churn-ai" target="_blank" rel="noopener">View the code</a></div></article>
+<article><div><h3>PyMentor AI</h3><small>Python, Streamlit, Groq API</small></div><div>A chatbot that helps students understand Python concepts through conversation. When the original model was deprecated, I moved the app to a supported one.</div></article>
+<article><div><h3>Electrical Fault Monitoring Dashboard</h3><small>Power BI</small></div><div>A dashboard tracking voltage, current, temperature, vibration and power, separating normal, warning and critical conditions to support maintenance decisions.</div></article>
+</section>
+<section id="skills"><h2>Skills</h2>
+<div class="row"><h3>Programming and data</h3><p>Python, SQL, Pandas, NumPy, EDA, data cleaning, feature engineering</p></div>
+<div class="row"><h3>Machine learning</h3><p>Scikit-learn, regression, Random Forest, decision trees, KNN, SVM, model evaluation</p></div>
+<div class="row"><h3>Visualisation and tools</h3><p>Power BI, Tableau, Plotly, Matplotlib, Seaborn, Streamlit, Git, SQLite, Oracle Database</p></div>
+</section>
+<section id="experience"><h2>Experience and education</h2>
+<div class="row"><h3>Data Science Intern<small>Dec 2026 to present</small></h3><p>Unified Mentor (remote)</p></div>
+<div class="row"><h3>AI and ML Intern<small>Jan to Feb 2026</small></h3><p>Edunet Foundation (IBM SkillsBuild, AICTE). Built AI Study Buddy.</p></div>
+<div class="row"><h3>Data Science Intern<small>Aug to Sep 2025</small></h3><p>Bascom Computer Education. Exploratory analysis, predictive models and dashboards.</p></div>
+<div class="row"><h3>Python Intern<small>Feb to Mar 2025</small></h3><p>Query Finder Solution. Automated data processing and reporting.</p></div>
+<div class="row"><h3>B.Tech CSE<small>2025 to 2029</small></h3><p>Indus University, Ahmedabad. CGPA 8.32 after three semesters.</p></div>
+<div class="row"><h3>Diploma in IT<small>2023 to 2025</small></h3><p>Monark University</p></div>
+<div class="row"><h3>Campus Mantri<small>May 2026 to present</small></h3><p>GeeksforGeeks. Also an active member of Google Developer Club.</p></div>
+</section>
+<section id="contact"><h2>Contact</h2>
+<p>I’m looking for data science and AI/ML internships.</p>
+<p><a href="mailto:nandinigoswami938@gmail.com">nandinigoswami938@gmail.com</a></p>
+<p><a href="https://linkedin.com/in/nandini-goswami-781980308" target="_blank" rel="noopener">Connect on LinkedIn</a></p>
+</section>
+</main>
+<footer>Nandini Goswami, Ahmedabad</footer>
+</body></html>
